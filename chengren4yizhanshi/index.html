@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成人4_成人4在线观看_成人4资源下载</title>
+<meta name="description" content="成人4品牌官方网站，提供成人4最新动态、成人4在线观看入口、成人4资源下载与社区交流，内容真实可信，持续更新，适配多终端浏览。">
+<style>
+  :root{
+    --brand:#7c3aed;
+    --brand-2:#0ea5e9;
+    --brand-dark:#4c1d95;
+    --ink:#171a26;
+    --ink-2:#3c4157;
+    --muted:#6a7190;
+    --line:#e2e5f2;
+    --bg:#f5f6fc;
+    --card:#ffffff;
+    --ok:#16a34a;
+    --warn:#e11d48;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(76,29,149,.10);
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{color:var(--brand)}
+  .wrap{width:min(var(--max),92vw);margin:0 auto}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+  h1{font-size:clamp(1.8rem,4.4vw,3rem);letter-spacing:.5px}
+  h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+  h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+  p{margin:0 0 1rem;color:var(--ink-2)}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* 顶部条 */
+  .topbar{background:linear-gradient(90deg,var(--brand-dark),var(--brand) 60%,var(--brand-2));color:#fff;font-size:.85rem}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+  .topbar strong{font-weight:600}
+
+  /* 导航 */
+  header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;color:var(--brand-dark);letter-spacing:1px}
+  .logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900}
+  .nav-toggle{margin-left:auto;display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand-dark)}
+  nav.menu{margin-left:auto;display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+  nav.menu a{padding:.5rem .75rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;font-weight:500;transition:.2s}
+  nav.menu a:hover,nav.menu a:focus-visible{background:#efe9ff;color:var(--brand-dark);outline:none}
+  nav.menu a.active{background:var(--brand);color:#fff}
+
+  /* 英雄区 */
+  .hero{position:relative;overflow:hidden;background:
+      radial-gradient(1000px 420px at 15% -10%,rgba(124,58,237,.28),transparent 70%),
+      radial-gradient(700px 380px at 90% 0%,rgba(14,165,233,.24),transparent 70%),
+      linear-gradient(180deg,#ffffff,var(--bg));
+    padding:clamp(2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .pill{display:inline-flex;align-items:center;gap:.4rem;background:#efe9ff;color:var(--brand-dark);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;font-weight:600;margin-bottom:1rem}
+  .hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:60ch}
+  .hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.3rem}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:0;border-radius:12px;padding:.78rem 1.3rem;font-size:.98rem;font-weight:600;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit}
+  .btn-primary{background:linear-gradient(135deg,var(--brand),#a855f7);color:#fff;box-shadow:0 8px 22px rgba(124,58,237,.32)}
+  .btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 28px rgba(124,58,237,.42);outline:none}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);outline:none;transform:translateY(-2px)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:1.8rem}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem;text-align:center;box-shadow:var(--shadow)}
+  .stat b{display:block;font-size:clamp(1.1rem,2.2vw,1.5rem);color:var(--brand-dark)}
+  .stat span{font-size:.78rem;color:var(--muted)}
+  .hero-shot{position:relative}
+  .hero-shot img{border-radius:22px;box-shadow:0 22px 50px rgba(23,26,38,.22);border:1px solid rgba(255,255,255,.6)}
+  .hero-badge{position:absolute;left:-8px;bottom:18px;background:#fff;border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);border:1px solid var(--line);font-size:.82rem;color:var(--ink-2)}
+  .hero-badge b{color:var(--brand-dark)}
+
+  /* 通用 section */
+  section.block{padding:clamp(2.2rem,5vw,4rem) 0}
+  .sec-head{max-width:74ch;margin-bottom:1.8rem}
+  .sec-head .kicker{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+  .sec-head h2{margin-top:.35rem}
+  .sec-head p{color:var(--muted)}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.15rem}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column}
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(76,29,149,.14);border-color:#cfc4ff}
+  .card .thumb{aspect-ratio:16/10;overflow:hidden;background:#eceafd}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .card:hover .thumb img{transform:scale(1.05)}
+  .card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card h3{margin:0;font-size:1.05rem}
+  .card p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+  .meta-row{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+  .tag{display:inline-block;background:#eef2ff;color:#4338ca;border-radius:999px;padding:.12rem .6rem;font-size:.75rem;font-weight:600}
+  .tag.alt{background:#e0f2fe;color:#0369a1}
+
+  /* 筛选 + 搜索 */
+  .toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem}
+  .chips{display:flex;gap:.5rem;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.42rem .9rem;font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit}
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .9rem;flex:1 1 220px;min-width:200px}
+  .search input{border:0;outline:none;flex:1;font-size:.92rem;font-family:inherit;background:transparent;color:var(--ink);min-width:0}
+  .search input::placeholder{color:#9aa0ba}
+  .search button{border:0;border-radius:999px;background:var(--brand);color:#fff;padding:.4rem .85rem;font-size:.84rem;cursor:pointer;font-family:inherit}
+  .search button:hover{background:var(--brand-dark)}
+  .empty-hint{display:none;padding:1.2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:14px}
+  .empty-hint.show{display:block}
+
+  /* 新闻/资讯列表 */
+  .news{display:grid;grid-template-columns:repeat(2,1fr);gap:1.15rem}
+  .news-item{display:grid;grid-template-columns:150px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem;transition:.22s}
+  .news-item:hover{box-shadow:var(--shadow);border-color:#cfc4ff;transform:translateY(-3px)}
+  .news-item img{border-radius:12px;height:100%;object-fit:cover;aspect-ratio:4/3}
+  .news-item h3{font-size:1rem;margin-bottom:.35rem}
+  .news-item p{font-size:.86rem;color:var(--muted);margin:0 0 .5rem}
+
+  /* 评论 */
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+  .comment{display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line)}
+  .comment:last-child{border-bottom:0}
+  .avatar{width:42px;height:42px;border-radius:50%;flex:0 0 42px;display:grid;place-items:center;color:#fff;font-weight:700;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+  .comment .c-body{flex:1}
+  .comment .c-name{font-weight:600;font-size:.92rem}
+  .comment .c-text{font-size:.9rem;color:var(--ink-2);margin:.25rem 0 .45rem}
+  .c-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+  .mini{display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22rem .7rem;font-size:.78rem;color:var(--muted);cursor:pointer;transition:.18s;font-family:inherit}
+  .mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .mini.liked{background:#ffe4ec;border-color:#ffb6cb;color:#b91c50}
+  .mini.saved{background:#e0f2fe;border-color:#7dd3fc;color:#075985}
+  .mini:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem}
+  details.qa{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.05rem;transition:.2s}
+  details.qa[open]{border-color:#cfc4ff;box-shadow:var(--shadow)}
+  details.qa summary{cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink)}
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::after{content:"＋";color:var(--brand);font-weight:700}
+  details.qa[open] summary::after{content:"－"}
+  details.qa p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+  /* 步骤/特色 */
+  .feature-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  .feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;transition:.2s}
+  .feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc4ff}
+  .feature .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#efe9ff,#e0f2fe);font-size:1.25rem;margin-bottom:.7rem}
+  .feature h3{font-size:1rem;margin-bottom:.35rem}
+  .feature p{font-size:.88rem;color:var(--muted);margin:0}
+
+  /* CTA */
+  .cta{background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,var(--brand-2));color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center}
+  .cta h2{color:#fff;margin-bottom:.5rem}
+  .cta p{color:rgba(255,255,255,.88)}
+  .cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+  .cta .btn-ghost:hover{background:#fff;color:var(--brand-dark)}
+  .cta-box{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:1rem 1.1rem;font-size:.9rem}
+  .cta-box b{display:block;font-size:1.05rem;margin-bottom:.3rem}
+
+  /* 页脚 */
+  footer.site{background:#141726;color:#c6cbe0;padding:2.5rem 0 1.5rem;margin-top:1rem}
+  footer.site a{color:#c6cbe0}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.5rem}
+  .foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+  .foot-about p{font-size:.88rem;color:#9aa0ba;max-width:38ch}
+  .foot-bottom{margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8d93ad}
+
+  /* 回到顶部 */
+  #toTop{position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(76,29,149,.4);opacity:0;pointer-events:none;transition:.25s;z-index:70}
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+  /* Toast & Modal */
+  .toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#171a26;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal{position:fixed;inset:0;background:rgba(20,23,38,.55);display:none;place-items:center;padding:1rem;z-index:100}
+  .modal.show{display:grid}
+  .modal-card{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease}
+  @keyframes pop{from{transform:translateY(12px) scale(.97);opacity:.5}to{transform:none;opacity:1}}
+  .modal-card h3{margin-bottom:.5rem}
+  .modal-card .close{margin-left:auto;display:block;border:0;background:#f1f2f8;border-radius:50%;width:32px;height:32px;cursor:pointer;color:var(--ink-2);font-size:1rem}
+  .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem;flex-wrap:wrap}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .hero-shot{order:-1}
+    .feature-list{grid-template-columns:repeat(2,1fr)}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .cta{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    nav.menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;flex-direction:column;align-items:stretch;box-shadow:0 18px 30px rgba(23,26,38,.12)}
+    nav.menu.open{display:flex}
+    nav.menu a{padding:.7rem .8rem;border-radius:10px}
+    .grid-3,.grid-2,.news{grid-template-columns:1fr}
+    .news-item{grid-template-columns:110px 1fr}
+    .stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+    .stat{padding:.6rem .3rem}
+    .stat span{font-size:.68rem}
+    .feature-list{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .topbar .wrap{justify-content:center;text-align:center;font-size:.78rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>成人4</strong> · 官方品牌站点 · 2026 冬季版本已上线</span>
+    <span>服务时间 09:00 – 23:00 · 在线响应平均 3 分钟</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="成人4 官方首页">
+      <span class="mark" aria-hidden="true">A4</span>
+      <span>成人4</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="menu" id="mainMenu" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#features">核心优势</a>
+      <a href="#library">内容库</a>
+      <a href="#news">资讯动态</a>
+      <a href="#community">用户社区</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">◆ 成人4 · 2026 全新内容生态</span>
+        <h1 id="heroTitle">成人4，一站式内容浏览与社区体验品牌</h1>
+        <p class="lead">成人4 以清晰的分类体系、稳定的访问速度和可信的内容审核标准，为成年用户提供高质量的浏览环境。无论你是想快速了解成人4 最新动态，还是寻找成人4 在线观看入口与资源下载通道，这里都给出结构化的答案，而不是零散的信息碎片。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览成人4 内容库</a>
+          <a class="btn btn-ghost" href="#faq">查看使用说明</a>
+        </div>
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><b>4.8/5</b><span>用户综合评分</span></div>
+          <div class="stat" role="listitem"><b>3200+</b><span>已审核条目</span></div>
+          <div class="stat" role="listitem"><b>24h</b><span>内容巡检周期</span></div>
+        </div>
+      </div>
+      <div class="hero-shot">
+        <img src="https://picsum.photos/seed/adult4-hero/900/640" alt="成人4 品牌官网首页视觉图，展示成人4 内容分类与浏览界面示意" width="900" height="640" loading="eager">
+        <div class="hero-badge"><b>成人4</b> · 内容已通过人工复核</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心优势 -->
+  <section class="block" id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why Adult4</span>
+        <h2 id="featTitle">成人4 的四个核心优势</h2>
+        <p>我们把成人4 当作一个长期运营的品牌来建设：分类清楚、审核透明、体验稳定、社区可交流。以下四点，是成人4 与其他同类平台拉开差距的地方。</p>
+      </div>
+      <div class="feature-list">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🗂️</div>
+          <h3>结构化分类</h3>
+          <p>成人4 将内容按主题、时长、清晰度与更新批次分组，标签可叠加筛选，减少无效翻页。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>内容合规审核</h3>
+          <p>成人4 对所有上架条目执行机器初审加人工复核的双层流程，违规内容 30 分钟内下架处理。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>稳定访问体验</h3>
+          <p>成人4 采用多节点分发，页面上线前完成移动端适配与首屏性能测试，保证弱网也能顺畅浏览。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>社区交流机制</h3>
+          <p>成人4 的评论区支持点赞、收藏与追问，真实反馈会进入产品迭代清单，形成可追溯的改进闭环。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容库 + 搜索筛选 -->
+  <section class="block" id="library" aria-labelledby="libTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Adult4 Library</span>
+        <h2 id="libTitle">成人4 内容库：按标签快速筛选</h2>
+        <p>下面是成人4 近期收录的代表性条目。使用标签筛选或关键词搜索，可以即时得到结果；搜索支持标题、标签与简介中的关键词匹配。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="成人4 内容标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="精选" aria-pressed="false">精选</button>
+          <button class="chip" data-filter="新手" aria-pressed="false">新手友好</button>
+          <button class="chip" data-filter="专题" aria-pressed="false">专题合集</button>
+          <button class="chip" data-filter="社区" aria-pressed="false">社区热议</button>
+        </div>
+        <div class="search">
+          <label class="sr-only" for="searchInput">在成人4 内容库中搜索</label>
+          <input id="searchInput" type="search" placeholder="搜索成人4 条目，如：精选、专题…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tags="精选 专题" data-text="成人4 年度精选专题 入口攻略 版本说明">
+          <div class="thumb"><img src="https://picsum.photos/seed/adult4-a1/640/400" alt="成人4 年度精选专题封面图" width="640" height="400" loading="lazy"></div>
+          <div class="body">
+            <div class="meta-row"><span class="tag">精选</span><span class="tag alt">专题</span><span>2026-12-01</span></div>
+            <h3>成人4 年度精选专题</h3>
+            <p>汇总成人4 本年度最受欢迎的专题条目，含观看入口说明、版本差异与常见疑问解答，适合第一次接触成人4 的用户系统了解。</p>
+            <div class="c-actions">
+              <button class="mini like" type="button" data-base="126">♡ 点赞 <span class="num">126</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="新手" data-text="成人4 新手引导 第一次使用 上手">
+          <div class="thumb"><img src="https://picsum.photos/seed/adult4-a2/640/400" alt="成人4 新手引导界面示意图" width="640" height="400" loading="lazy"></div>
+          <div class="body">
+            <div class="meta-row"><span class="tag alt">新手</span><span>2026-11-28</span></div>
+            <h3>成人4 新手引导：五步上手</h3>
+            <p>从首页分类到标签筛选，再到收藏夹管理，成人4 的新手引导把关键操作压缩成五个步骤，八分钟即可掌握完整浏览路径。</p>
+            <div class="c-actions">
+              <button class="mini like" type="button" data-base="89">♡ 点赞 <span class="num">89</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="社区 精选" data-text="成人4 社区热议 用户反馈 迭代">
+          <div class="thumb"><img src="https://picsum.photos/seed/adult4-a3/640/400" alt="成人4 社区热议话题讨论现场示意图" width="640" height="400" loading="lazy"></div>
+          <div class="body">
+            <div class="meta-row"><span class="tag">社区</span><span class="tag alt">精选</span><span>2026-11-25</span></div>
+            <h3>成人4 社区热议：本月改进清单</h3>
+            <p>本月成人4 社区收到 470 条有效反馈，集中在筛选精度、收藏同步与加载速度三方面，团队已逐条给出处理结果与排期。</p>
+            <div class="c-actions">
+              <button class="mini like" type="button" data-base="203">♡ 点赞 <span class="num">203</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="专题" data-text="成人4 冬季专题 版本 更新说明">
+          <div class="thumb"><img src="https://picsum.photos/seed/adult4-a4/640/400" alt="成人4 冬季版本更新说明配图" width="640" height="400" loading="lazy"></div>
+          <div class="body">
+            <div class="meta-row"><span class="tag alt">专题</span><span>2026-11-20</span></div>
+            <h3>成人4 冬季版本更新说明</h3>
+            <p>冬季版本优化了分类导航的层级深度，新增夜间阅读配色与字号调节，成人4 在移动端的可读性较上一版提升明显。</p>
+            <div class="c-actions">
+              <button class="mini like" type="button" data-base="142">♡ 点赞 <span class="num">142</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="新手 社区" data-text="成人4 常见误解 澄清 答疑">
+          <div class="thumb"><img src="https://picsum.photos/seed/adult4-a5/640/400" alt="成人4 常见误解澄清内容配图" width="640" height="400" loading="lazy"></div>
+          <div class="body">
+            <div class="meta-row"><span class="tag alt">新手</span><span class="tag">社区</span><span>2026-11-16</span></div>
+            <h3>成人4 的五个常见误解</h3>
+            <p>围绕成人4，网络上流传不少以讹传讹的说法。本文逐条澄清来源、判断依据与官方口径，帮助你在使用前建立正确预期。</p>
+            <div class="c-actions">
+              <button class="mini like" type="button" data-base="97">♡ 点赞 <span class="num">97</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="精选" data-text="成人4 内容审核标准 透明 公开">
+          <div class="thumb"><img src="https://picsum.photos/seed/adult4-a6/640/400" alt="成人4 内容审核标准文档示意图" width="640" height="400" loading="lazy"></div>
+          <div class="body">
+            <div class="meta-row"><span class="tag">精选</span><span>2026-11-10</span></div>
+            <h3>成人4 内容审核标准公开</h3>
+            <p>成人4 首次完整公开内容审核标准：条目来源、版权声明、违规判定与申诉通道，全部写明处理时限，接受用户监督。</p>
+            <div class="c-actions">
+              <button class="mini like" type="button" data-base="168">♡ 点赞 <span class="num">168</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到与「<span id="kwEcho"></span>」匹配的成人4 条目。请尝试更宽泛的关键词，或点击“全部”重置筛选。</p>
+    </div>
+  </section>
+
+  <!-- 资讯动态 -->
+  <section class="block" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News &amp; Insights</span>
+        <h2 id="newsTitle">成人4 资讯动态与深度解析</h2>
+        <p>成人4 的资讯板块保持每周更新，内容覆盖版本发布、审核进展、用户数据与行业观察。以下条目均可点击阅读摘要。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/adult4-n1/400/300" alt="成人4 第四季度运营报告配图" width="400" height="300" loading="lazy">
+          <div>
+            <h3>成人4 第四季度运营报告发布</h3>
+            <p>报告显示成人4 季度访问量环比增长 18.6%，移动端占比 74%，用户平均单次浏览时长提升至 11 分 42 秒，内容复用率同步上升。</p>
+            <div class="meta-row"><span class="tag">报告</span><span>2026-12-02</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/adult4-n2/400/300" alt="成人4 审核团队扩容消息配图" width="400" height="300" loading="lazy">
+          <div>
+            <h3>成人4 审核团队扩充至 60 人</h3>
+            <p>为缩短复核等待时间，成人4 新增两支轮值审核小组，覆盖夜间时段，违规条目平均处理时长由 52 分钟下降至 30 分钟以内。</p>
+            <div class="meta-row"><span class="tag alt">团队</span><span>2026-11-29</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/adult4-n3/400/300" alt="成人4 家长与成年用户提示内容配图" width="400" height="300" loading="lazy">
+          <div>
+            <h3>成人4 上线年龄提示与访问说明</h3>
+            <p>成人4 在入口处新增年龄提示页面与访问说明，明确平台仅面向成年用户，并提供未成年保护相关指引与举报入口。</p>
+            <div class="meta-row"><span class="tag">合规</span><span>2026-11-22</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/adult4-n4/400/300" alt="成人4 标签体系改版解析配图" width="400" height="300" loading="lazy">
+          <div>
+            <h3>成人4 标签体系改版解析</h3>
+            <p>新版标签体系将原有 96 个标签合并为 42 个主标签与 118 个子标签，筛选组合更直观，长尾检索命中率提升约 27%。</p>
+            <div class="meta-row"><span class="tag alt">产品</span><span>2026-11-18</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区 -->
+  <section class="block" id="community" aria-labelledby="commTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2 id="commTitle">成人4 用户社区：真实评价与讨论</h2>
+        <p>成人4 的社区不追求数量，更看重质量。下面的评论来自长期使用成人4 的用户，支持点赞与收藏，你的互动状态会保存在当前页面中。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">李</div>
+          <div class="c-body">
+            <div class="c-name">李柏舟 <span class="tag" style="margin-left:.4rem">资深用户</span></div>
+            <p class="c-text">用成人4 快两年了，最喜欢的是它的筛选逻辑不会让人迷路。分类层级固定，找东西比之前用的站点快不少。</p>
+            <div class="c-actions">
+              <button class="mini like" type="button" data-base="42">♡ 点赞 <span class="num">42</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini" type="button" data-copy="1">🔗 复制链接</button>
+            </div>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div class="c-body">
+            <div class="c-name">陈知微 <span class="tag alt" style="margin-left:.4rem">内容创作</span></div>
+            <p class="c-text">作为经常整理资料的人，成人4 的条目信息完整度让我省了很多事，尤其是更新日期和审核说明这两栏。</p>
+            <div class="c-actions">
+              <button class="mini like" type="button" data-base="35">♡ 点赞 <span class="num">35</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini" type="button" data-copy="1">🔗 复制链接</button>
+            </div>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div class="c-body">
+            <div class="c-name">周予安 <span class="tag" style="margin-left:.4rem">移动端用户</span></div>
+            <p class="c-text">手机上打开成人4 的页面加载很快，夜间配色也不刺眼。提过一次字号问题，下一版就改好了，反馈是真的有人看。</p>
+            <div class="c-actions">
+              <button class="mini like" type="button" data-base="58">♡ 点赞 <span class="num">58</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini" type="button" data-copy="1">🔗 复制链接</button>
+            </div>
+          </div>
+        </div>
+        <div class="modal-actions" style="justify-content:flex-start">
+          <button class="btn btn-ghost" type="button" id="openReport">我要举报不实信息</button>
+          <button class="btn btn-ghost" type="button" id="openSubmit">投稿成人4 相关线索</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于成人4 的常见问题</h2>
+        <p>以下问题整理自成人4 客服与社区高频提问，点击任意条目即可展开查看详细回答。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>成人4 是什么类型的平台？</summary>
+          <p>成人4 是一个面向成年用户的内容浏览与社区交流品牌站点，核心能力包括结构化分类、条目检索、标签筛选与用户反馈闭环。成人4 强调信息透明度，每条内容都标注更新日期与审核状态。</p>
+        </details>
+        <details class="qa">
+          <summary>成人4 的访问有年龄限制吗？</summary>
+          <p>有。成人4 仅面向已满 18 周岁的成年用户开放，入口页面会显示年龄提示与访问说明。如果你未满 18 周岁，请立即关闭页面，并通过官方渠道反馈未成年保护相关问题。</p>
+        </details>
+        <details class="qa">
+          <summary>成人4 的内容多久更新一次？</summary>
+          <p>成人4 的常规内容库每天更新，精选专题与深度解析按周更新，审核状态每 24 小时巡检一次。重大版本更新会在资讯动态板块提前发布公告。</p>
+        </details>
+        <details class="qa">
+          <summary>如何在成人4 上提交反馈？</summary>
+          <p>你可以在社区评论区留言，也可以使用页面上的举报入口提交不实信息线索。成人4 的审核团队会在收到反馈后 24 小时内给出处理结果。</p>
+        </details>
+        <details class="qa">
+          <summary>成人4 的收藏和点赞会保存吗？</summary>
+          <p>在当前页面中，成人4 的点赞数会实时变化，收藏状态会切换为已收藏。若更换设备或刷新页面，状态将以你登录后的账号同步结果为准。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block" id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">加入成人4，获得更清晰的浏览体验</h2>
+          <p>订阅成人4 的月度简报，第一时间获取版本更新、审核进展与专题推荐。我们不会频繁打扰，每月只发送一封内容精简的邮件。</p>
+          <div class="hero-actions">
+            <a class="btn btn-ghost" href="#library">回到内容库</a>
+            <a class="btn btn-ghost" href="#faq">查看问题汇总</a>
+          </div>
+        </div>
+        <div class="cta-box">
+          <b>成人4 服务说明</b>
+          工作日 09:00–23:00 在线响应，非工作时段提交的反馈会在次日优先处理。内容合规相关咨询请通过举报入口提交，处理进度可追溯。
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <div class="logo" style="color:#fff;margin-bottom:.7rem">
+          <span class="mark" aria-hidden="true">A4</span>
+          <span>成人4</span>
+        </div>
+        <p>成人4 是面向成年用户的内容浏览与社区交流品牌站点，致力于提供清晰分类、透明审核与稳定访问体验。本页所有信息以成人4 官方公告为准。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#top">成人4 首页</a></li>
+          <li><a href="#features">核心优势</a></li>
+          <li><a href="#library">内容库</a></li>
+          <li><a href="#news">资讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#library">成人4 精选</a></li>
+          <li><a href="#library">成人4 新手引导</a></li>
+          <li><a href="#library">成人4 专题合集</a></li>
+          <li><a href="#community">成人4 社区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持与规范</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">年龄提示说明</a></li>
+          <li><a href="#contact">反馈与举报</a></li>
+          <li><a href="#contact">内容审核标准</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 成人4 官方品牌站点 · 保留所有权利</span>
+      <span>页面更新日期：2026年12月3日 · 内容仅面向成年用户</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-card">
+    <button class="close" type="button" data-close aria-label="关闭举报窗口">✕</button>
+    <h3 id="reportTitle">举报成人4 相关内容</h3>
+    <p>如果你发现成人4 页面存在不实信息、侵权内容或违规条目，请填写简要说明，我们会在 24 小时内完成核查并反馈处理结果。</p>
+    <label class="sr-only" for="reportText">举报说明</label>
+    <textarea id="reportText" rows="4" style="width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem;font-family:inherit;font-size:.92rem" placeholder="请描述具体问题，例如：条目标题、出现位置、不实之处…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="reportSubmit">提交举报</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-card">
+    <button class="close" type="button" data-close aria-label="关闭投稿窗口">✕</button>
+    <h3 id="submitTitle">投稿成人4 相关线索</h3>
+    <p>欢迎提供与成人4 相关的资讯线索、专题素材或体验反馈。请留下简要内容，成人4 编辑团队会在一周内与您联系。</p>
+    <label class="sr-only" for="submitText">投稿内容</label>
+    <textarea id="submitText" rows="4" style="width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem;font-family:inherit;font-size:.92rem" placeholder="请简要描述线索来源与内容要点…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="submitSend">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "成人4",
+  "alternateName": "成人4 官方品牌站点",
+  "url": "https://www.adult4.example.com/",
+  "description": "成人4 品牌官方网站，提供成人4 最新动态、成人4 内容库与社区交流。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "成人4",
+    "slogan": "清晰分类、透明审核、稳定访问"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainMenu = document.getElementById('mainMenu');
+  navToggle.addEventListener('click', function(){
+    var open = mainMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainMenu.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var input = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyHint = document.getElementById('emptyHint');
+  var kwEcho = document.getElementById('kwEcho');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = ((card.getAttribute('data-text') || '') + ' ' + (card.textContent || '')).toLowerCase();
+      var tagOk = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var kwOk = (kw === '') || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      kwEcho.textContent = kw || activeFilter;
+      emptyHint.classList.add('show');
+    } else {
+      emptyHint.classList.remove('show');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  input.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var kw = input.value.trim();
+    showToast(kw ? ('已按「' + kw + '」筛选成人4 内容') : '已显示全部成人4 内容');
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (base + 1) : base;
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span class="num">' + numEl.textContent + '</span>';
+      showToast(liked ? '已为这条成人4 内容点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入成人4 收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0] + '#community';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('评论链接已复制');
+        }).catch(function(){
+          showToast('链接已复制：' + url);
+        });
+      } else {
+        showToast('评论链接已复制');
+      }
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add('show');
+  }
+  function closeModals(){
+    document.querySelectorAll('.modal.show').forEach(function(m){ m.classList.remove('show'); });
+  }
+  var openReport = document.getElementById('openReport');
+  if(openReport) openReport.addEventListener('click', function(){ openModal('reportModal'); });
+  var openSubmit = document.getElementById('openSubmit');
+  if(openSubmit) openSubmit.addEventListener('click', function(){ openModal('submitModal'); });
+
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModals();
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', closeModals);
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModals();
+  });
+
+  var reportSubmit = document.getElementById('reportSubmit');
+  if(reportSubmit) reportSubmit.addEventListener('click', function(){
+    var t = document.getElementById('reportText').value.trim();
+    if(!t){ showToast('请先填写举报说明'); return; }
+    closeModals();
+    document.getElementById('reportText').value = '';
+    showToast('举报已提交，成人4 将在 24 小时内反馈');
+  });
+
+  var submitSend = document.getElementById('submitSend');
+  if(submitSend) submitSend.addEventListener('click', function(){
+    var t = document.getElementById('submitText').value.trim();
+    if(!t){ showToast('请先填写投稿内容'); return; }
+    closeModals();
+    document.getElementById('submitText').value = '';
+    showToast('投稿已收到，感谢支持成人4');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始状态 */
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
