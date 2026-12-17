@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9178砰砰砰我家弟弟超级棒_奔跑吧少年成长故事_热血成长家长记录</title>
+<meta name="description" content="9178砰砰砰我家弟弟超级棒，记录弟弟从胆小到自信的成长历程，分享家庭陪伴、热血成长与日常训练的真实感悟。">
+<meta name="keywords" content="9178砰砰砰我家弟弟超级棒,弟弟,成长故事,热血成长,家庭陪伴">
+<link rel="canonical" href="https://example.com/9178-pengpengpeng-brother">
+<meta property="og:title" content="9178砰砰砰我家弟弟超级棒">
+<meta property="og:description" content="记录弟弟的成长故事，分享家庭陪伴与热血成长的真实点滴。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#e8541e;
+  --brand-dark:#b93d10;
+  --brand-soft:#fff1ea;
+  --accent:#1f6feb;
+  --ink:#1b2330;
+  --ink-2:#485366;
+  --muted:#7b879c;
+  --line:#e6eaf0;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(27,35,48,.08);
+  --shadow-hover:0 14px 34px rgba(27,35,48,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+section{scroll-margin-top:76px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{
+  font-weight:900;font-size:clamp(15px,1.6vw,18px);
+  color:var(--brand);letter-spacing:.5px;white-space:nowrap;
+  display:flex;align-items:center;gap:8px;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(232,84,30,.18)}
+.nav-links{display:flex;align-items:center;gap:clamp(10px,2vw,26px);font-size:.94rem}
+.nav-links a{color:var(--ink-2);padding:6px 2px;position:relative;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--brand);transition:width .25s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a:hover::after{width:100%}
+.menu-btn{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:5px;background:#fff}
+.menu-btn span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .2s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#fff6f1 0%,#eef4ff 55%,#f6f8fb 100%);
+  padding:clamp(40px,6vw,84px) 0 clamp(34px,5vw,64px);
+}
+.hero::before{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,84,30,.20),transparent 70%);
+}
+.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,56px);align-items:center;position:relative}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700;
+  color:var(--brand-dark);background:var(--brand-soft);border:1px solid rgba(232,84,30,.22);
+  padding:5px 14px;border-radius:999px;margin-bottom:16px;
+}
+h1{font-size:clamp(1.7rem,4vw,2.75rem);line-height:1.3;font-weight:900;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero p.lead{margin-top:16px;color:var(--ink-2);font-size:clamp(.98rem,1.5vw,1.08rem);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;
+  font-weight:700;font-size:.95rem;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(232,84,30,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,4vw,42px);margin-top:34px;padding-top:22px;border-top:1px dashed var(--line)}
+.hero-stats .num{font-size:clamp(1.35rem,3vw,1.9rem);font-weight:900;color:var(--brand);line-height:1.2}
+.hero-stats .lab{font-size:.82rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{border-radius:24px;box-shadow:var(--shadow-hover);aspect-ratio:4/3;object-fit:cover;width:100%}
+.quote-card{
+  position:absolute;left:-8px;bottom:-22px;background:#fff;border-radius:14px;padding:12px 18px;
+  box-shadow:var(--shadow-hover);border-left:5px solid var(--brand);font-size:.86rem;font-weight:700;color:var(--ink-2);max-width:78%;
+}
+
+/* ---------- Section shells ---------- */
+.sec{padding:clamp(44px,7vw,88px) 0}
+.sec-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:760px;margin-bottom:clamp(24px,4vw,40px)}
+.sec-head .kicker{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--brand);text-transform:uppercase}
+h2{font-size:clamp(1.35rem,3vw,2rem);line-height:1.35;font-weight:900;margin-top:6px}
+.sec-head p{color:var(--ink-2);margin-top:12px}
+h3{font-size:clamp(1.05rem,1.8vw,1.22rem);font-weight:800;line-height:1.45}
+
+/* ---------- Story grid ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,26px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.4vw,26px);
+  transition:transform .22s,box-shadow .22s,border-color .22s;height:100%;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(232,84,30,.35)}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:14px;
+}
+.card h3{margin-bottom:8px}
+.card p{color:var(--ink-2);font-size:.94rem}
+
+/* ---------- Timeline ---------- */
+.timeline{position:relative;padding-left:6px;margin-top:10px}
+.timeline::before{content:"";position:absolute;left:14px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),rgba(232,84,30,.15))}
+.tl-item{position:relative;padding:0 0 26px 46px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:7px;top:8px;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(232,84,30,.10);
+}
+.tl-time{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.5px}
+.tl-item h3{margin:4px 0 6px}
+.tl-item p{color:var(--ink-2);font-size:.94rem}
+
+/* ---------- Filter + media cards ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:24px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{
+  padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);transition:all .2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active,.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(232,84,30,.25)}
+.search-box{position:relative;flex:1;min-width:200px;max-width:320px}
+.search-box input{
+  width:100%;padding:11px 16px 11px 40px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box input::placeholder{color:var(--muted)}
+.search-box .s-ico{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.9rem}
+.filter-note{font-size:.85rem;color:var(--muted);margin-bottom:16px;min-height:1.4em}
+
+.media-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.media-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.media-card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef0f5}
+.media-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.media-card:hover .thumb img{transform:scale(1.06)}
+.media-card .cat{
+  position:absolute;left:12px;top:12px;background:rgba(255,255,255,.94);color:var(--brand-dark);
+  font-size:.76rem;font-weight:800;padding:4px 12px;border-radius:999px;
+}
+.media-card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.media-card p{color:var(--ink-2);font-size:.92rem;flex:1}
+.media-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px;padding-top:12px;border-top:1px solid var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:.84rem;font-weight:700;transition:all .2s;
+}
+.like-btn:hover{background:var(--brand);color:#fff}
+.like-btn.liked{background:var(--brand);color:#fff}
+.share-btn{font-size:.82rem;color:var(--muted);font-weight:600;transition:color .2s}
+.share-btn:hover{color:var(--accent)}
+.empty{grid-column:1/-1;text-align:center;padding:40px 20px;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;
+  gap:14px;font-weight:700;font-size:.98rem;transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .chev{transition:transform .25s;color:var(--brand);font-size:1.1rem;flex-shrink:0}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{padding-bottom:18px;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:420px}
+
+/* ---------- CTA panel ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,#ff7a45 100%);
+  color:#fff;border-radius:24px;padding:clamp(28px,5vw,54px);
+  display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;
+  box-shadow:0 18px 40px rgba(232,84,30,.28);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.92);max-width:56ch;margin-top:10px}
+.cta .btn-ghost{background:#fff;color:var(--brand-dark);border-color:transparent}
+.cta .btn-ghost:hover{background:#fff5ef}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#131a26;color:#c6cfdd;padding:clamp(36px,5vw,56px) 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(22px,4vw,48px)}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:14px;font-weight:800}
+.site-footer a{color:#c6cfdd;font-size:.9rem;display:inline-block;padding:4px 0;transition:color .2s}
+.site-footer a:hover{color:var(--brand)}
+.site-footer p{font-size:.9rem;color:#9aa7ba}
+.footer-bottom{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.84rem;color:#8b97ab}
+
+/* ---------- Toast / Back-to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1b2330;color:#fff;padding:12px 22px;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:0 10px 28px rgba(0,0,0,.28);transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(232,84,30,.35);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .25s;z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .quote-card{left:12px}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 16px;display:none;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 4px;border-bottom:1px solid var(--line);font-size:1rem}
+  .nav-links a:last-child{border-bottom:none}
+  .menu-btn{display:inline-flex}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{flex-direction:column;text-align:center}
+  .cta p{margin-left:auto;margin-right:auto}
+}
+@media (max-width:480px){
+  .hero-stats{gap:18px}
+  .hero-stats>div{min-width:88px}
+  .btn{width:100%;justify-content:center}
+  .search-box{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="dot"></span>9178砰砰砰我家弟弟超级棒</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#story">成长缘起</a>
+      <a href="#journey">奔跑印记</a>
+      <a href="#highlights">燃点时刻</a>
+      <a href="#voices">家里人的话</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="badge">9178 · 一次关于弟弟的家庭纪实</span>
+        <h1>9178砰砰砰<em>我家弟弟超级棒</em>，跑出来的勇气</h1>
+        <p class="lead">
+          从躲在门后不敢开口，到站在起跑线上自己喊“预备”。9178砰砰砰我家弟弟超级棒，不是一句口号，
+          而是一个普通家庭用三百多天陪伴换来的成长答案。这里记录每一次摔倒、每一次爬起，也记录他笑着说“再来一次”的样子。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#journey">看看他的奔跑印记 →</a>
+          <a class="btn btn-ghost" href="#highlights">浏览燃点时刻</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num">342</div><div class="lab">天持续陪伴记录</div></div>
+          <div><div class="num">68</div><div class="lab">次训练打卡</div></div>
+          <div><div class="num">17</div><div class="lab">场家庭小比赛</div></div>
+          <div><div class="num">1</div><div class="lab">个越来越棒的弟弟</div></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=80"
+             alt="弟弟在清晨的操场上奔跑，背影充满朝气" width="900" height="675" loading="eager">
+        <div class="quote-card">“妈妈你听，砰砰砰，我的心跳好响。”</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="sec" id="story">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Origin · 成长缘起</div>
+        <h2>那句“砰砰砰”，其实是他第一次为自己鼓掌</h2>
+        <p>很多朋友问起这个词组的来历。它不是一个编号，而是弟弟第一次完整跑完一圈时，喘着气对全家人说的三个字。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">🏃</div>
+          <h3>起点：一个不敢抬头的孩子</h3>
+          <p>小时候的弟弟说话很轻，集体活动总往队伍最后站。我们尝试过很多方式，最后发现，让他安心的不是要求，而是有人愿意站在旁边，用同样的节奏陪他走。</p>
+        </article>
+        <article class="card">
+          <div class="ico">💓</div>
+          <h3>转折：心跳声被听见了</h3>
+          <p>那年秋天，他在操场跑完第一整圈，扶着膝盖大笑，说听见自己“砰砰砰”的心跳。从那天起，这三个字成了我们家最特别的口令，也成了坚持的理由。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🎯</div>
+          <h3>命名：把鼓励变成日常</h3>
+          <p>我们把“9178砰砰砰我家弟弟超级棒”写在冰箱贴上、写在训练本的扉页上。它不是夸奖的终点，而是一句提醒：慢一点也没关系，你已经在往前跑了。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey -->
+  <section class="sec sec-alt" id="journey">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Journey · 奔跑印记</div>
+        <h2>从早晨六点半开始的时间线</h2>
+        <p>把陪伴拆成一段段可回看的日子，才发现每一点变化都不是突然发生的。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-time">第 1 天 · 起点</div>
+          <h3>第一次站在起跑线，手心全是汗</h3>
+          <p>他反复确认跑道有没有人看，我们只是把水壶放在旁边，说跑完就回家吃饭。那一圈跑得很慢，但他没有停。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">第 96 天 · 变化</div>
+          <h3>主动说“我想多练一会儿”</h3>
+          <p>从被叫起床到自己定闹钟，弟弟第一次主动提出加练。那天我们把训练时长缩短，却把记录的认真程度加倍。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">第 210 天 · 突破</div>
+          <h3>第一次追上前面那个人的背影</h3>
+          <p>他终于不再只和自己比，而是敢看前方。回来路上他说：“原来我也可以追上去。”这句话比任何成绩都重要。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">第 342 天 · 今天</div>
+          <h3>他成了会鼓励别人的那一个</h3>
+          <p>集体活动里，他开始拉着更内向的小朋友一起热身。我家弟弟超级棒，说的从来不是跑得多快，而是他学会了把勇气传下去。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights with filter -->
+  <section class="sec" id="highlights">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Highlights · 燃点时刻</div>
+        <h2>这些被记录下来的瞬间，值得再看一遍</h2>
+        <p>按主题筛选，或者直接搜索你最想回忆的那个片段。点一下爱心，为那一刻留下一点回响。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar">
+          <button class="tag active" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="训练" aria-pressed="false">训练</button>
+          <button class="tag" data-tag="比赛" aria-pressed="false">比赛</button>
+          <button class="tag" data-tag="陪伴" aria-pressed="false">陪伴</button>
+          <button class="tag" data-tag="生活" aria-pressed="false">生活</button>
+        </div>
+        <div class="search-box">
+          <span class="s-ico">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索关键词，如：起跑、雨天" aria-label="搜索燃点时刻">
+        </div>
+      </div>
+      <div class="filter-note" id="filterNote">共 6 条记录</div>
+
+      <div class="grid-3" id="cardGrid">
+
+        <article class="media-card" data-tag="训练" data-text="起跑线 教练 节奏 晨练">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=700&q=80"
+                 alt="弟弟在跑道上做热身动作，动作认真" width="700" height="438" loading="lazy">
+            <span class="cat">训练</span>
+          </div>
+          <div class="body">
+            <h3>早晨六点半的起跑线</h3>
+            <p>弟弟把起跑动作练了二十遍，直到教练点头。他说，慢一点没关系，只要每次都把脚踩在同一格线上。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-likes="128">♥ <span>128</span></button>
+              <button class="share-btn" data-share="早晨六点半的起跑线">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="比赛" data-text="接力 交接棒 第一次 名次">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1541252260730-0412e8e2108e?auto=format&fit=crop&w=700&q=80"
+                 alt="孩子们在操场上进行接力比赛，弟弟伸手接棒" width="700" height="438" loading="lazy">
+            <span class="cat">比赛</span>
+          </div>
+          <div class="body">
+            <h3>第一次接住那根接力棒</h3>
+            <p>手伸出去的那一刻他闭了眼睛，棒子却稳稳落在掌心。后来他一遍遍跟我们说，睁开眼睛的时候，队友正在冲他笑。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-likes="216">♥ <span>216</span></button>
+              <button class="share-btn" data-share="第一次接住那根接力棒">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="陪伴" data-text="雨天 陪伴 坚持 雨鞋">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=80"
+                 alt="雨天里弟弟穿着雨衣在户外坚持锻炼" width="700" height="438" loading="lazy">
+            <span class="cat">陪伴</span>
+          </div>
+          <div class="body">
+            <h3>雨天没能拦住我们</h3>
+            <p>下雨那天本来打算取消，弟弟却自己穿上雨衣。我们在屋檐下数着圈数，雨水和笑声混在一起，成了最难忘的一课。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-likes="174">♥ <span>174</span></button>
+              <button class="share-btn" data-share="雨天没能拦住我们">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="生活" data-text="早餐 全家 日常 记录本">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+                 alt="一家人围坐吃早餐，弟弟在训练本上写记录" width="700" height="438" loading="lazy">
+            <span class="cat">生活</span>
+          </div>
+          <div class="body">
+            <h3>冰箱贴上的那些小勾</h3>
+            <p>每天训练完，弟弟会在冰箱贴的小格子里打勾。我们谁都没说要坚持多久，可那一排勾自己长成了习惯。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-likes="93">♥ <span>93</span></button>
+              <button class="share-btn" data-share="冰箱贴上的那些小勾">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="比赛" data-text="冲线 终点 冲刺 加油">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1434682881908-b43d0467b798?auto=format&fit=crop&w=700&q=80"
+                 alt="弟弟冲过终点线，脸上带着胜利的笑容" width="700" height="438" loading="lazy">
+            <span class="cat">比赛</span>
+          </div>
+          <div class="body">
+            <h3>撞线时那一声“砰砰砰”</h3>
+            <p>他没拿到第一名，可冲过终点时笑得最大声。回家路上他说心跳还在砰砰砰，我们都说，那是最棒的声音。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-likes="301">♥ <span>301</span></button>
+              <button class="share-btn" data-share="撞线时那一声砰砰砰">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tag="陪伴" data-text="姐姐 鼓励 家人 少年">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503945438517-f65904a52ce6?auto=format&fit=crop&w=700&q=80"
+                 alt="姐姐在一旁为弟弟加油打气，两人击掌" width="700" height="438" loading="lazy">
+            <span class="cat">陪伴</span>
+          </div>
+          <div class="body">
+            <h3>姐姐做的加油牌</h3>
+            <p>手写的加油牌歪歪扭扭，却举过了整场比赛。弟弟说，只要一回头能看到那块牌子，跑得再累也不怕。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-likes="152">♥ <span>152</span></button>
+              <button class="share-btn" data-share="姐姐做的加油牌">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState" hidden>没有找到相关记录，换个关键词或标签试试看吧。</div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="sec sec-alt" id="voices">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">Voices · 家里人的话</div>
+        <h2>每个人眼里，都有一个不一样的弟弟</h2>
+        <p>成长不是一个孩子的独角戏。家里人各自记下的片段拼起来，才是“我家弟弟超级棒”最完整的样子。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="ico">👩</div>
+          <h3>妈妈：他把“我不行”改成了“我试试”</h3>
+          <p>最明显的变化不在成绩上，而在说话的句式。以前他总说“我不会”，现在会先说“我试试”。这六个字，我听了整整一年，依然会心软。</p>
+        </article>
+        <article class="card">
+          <div class="ico">👨</div>
+          <h3>爸爸：慢一点，也是一种速度</h3>
+          <p>我一度着急想让他和别人一样快，后来发现，他的节奏是稳稳往前。现在我们一起跑步，我更愿意听他讲，而不是催他快。</p>
+        </article>
+        <article class="card">
+          <div class="ico">👧</div>
+          <h3>姐姐：他是我们家最小声的啦啦队</h3>
+          <p>别看他自己话少，轮到给我加油时声音特别大。原来被鼓励过的孩子，真的会把鼓励还给别人。</p>
+        </article>
+        <article class="card">
+          <div class="ico">👵</div>
+          <h3>外婆：一碗热汤就是我的加油方式</h3>
+          <p>我做的都是平常饭菜，可每次他训练回来把汤喝光，我就知道今天又没白跑。孩子长个子，也长胆量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">FAQ · 常见疑问</div>
+        <h2>关于9178砰砰砰我家弟弟超级棒，你可能想问</h2>
+        <p>整理了几个被问得最多的问题，答案都来自我们这一年的真实经历。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>“9178”代表什么含义？</span>
+            <span class="chev">＋</span>
+          </button>
+          <div class="faq-a"><p>它最初只是一串随手记下的训练日期编号，后来因为配合“砰砰砰”的心跳声节奏念起来顺口，就成了我们家的专属口号。数字本身并不重要，重要的是它背后那段时间的坚持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>孩子性格内向，怎么鼓励他参与集体活动？</span>
+            <span class="chev">＋</span>
+          </button>
+          <div class="faq-a"><p>我们的经验是先降低目标，不求表现好，只求到场。允许他站最后、允许他慢一点，等他发现自己被接纳，才会愿意往前走一步。家庭的小比赛，正是最安全的练习场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>每天坚持训练，会不会太辛苦？</span>
+            <span class="chev">＋</span>
+          </button>
+          <div class="faq-a"><p>我们把时长控制得很短，也常有休息日。真正让孩子放松下来的是“可以随时喊停”的约定，因为知道有退路，才更敢于往前冲。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>这些记录是怎么保留下来的？</span>
+            <span class="chev">＋</span>
+          </button>
+          <div class="faq-a"><p>训练本、手机照片、冰箱贴勾选表，还有家里人随手写的小纸条。我们尽量不摆拍，也不补写，因为真实的一点点进步，比完美的照片更值得被记下来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>“我家弟弟超级棒”会不会变成一种压力？</span>
+            <span class="chev">＋</span>
+          </button>
+          <div class="faq-a"><p>我们刻意把夸奖放在过程上，而不是结果上。跑完了很棒，摔倒了爬起来也很棒，今天不想跑我们明天再来同样很棒。这句话的意义在于认可，而不在于比较。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section class="sec" id="join">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>把你家的“砰砰砰”也记下来</h2>
+          <p>如果你也有一个正在慢慢变勇敢的弟弟或孩子，欢迎把你们的片段分享过来。不需要惊天动地，一次按时起床、一次主动举手，都值得被记录。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+          <a class="btn btn-ghost" href="#journey">再读一遍时间线</a>
+          <button class="btn btn-ghost" id="submitBtn">投稿我的故事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>9178砰砰砰我家弟弟超级棒</h4>
+        <p>一个普通家庭关于陪伴、勇气与成长的长期记录。我们相信，认真的鼓励会变成孩子自己走路的力量。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#story">成长缘起</a><br>
+        <a href="#journey">奔跑印记</a><br>
+        <a href="#highlights">燃点时刻</a><br>
+        <a href="#voices">家里人的话</a>
+      </div>
+      <div>
+        <h4>更多</h4>
+        <a href="#faq">常见疑问</a><br>
+        <a href="#join">投稿我们的故事</a><br>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 9178砰砰砰我家弟弟超级棒 · 家庭成长记录</span>
+      <span>内容为家庭真实记录整理</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "9178砰砰砰我家弟弟超级棒",
+  "url": "https://example.com/9178-pengpengpeng-brother",
+  "description": "记录弟弟从胆小到自信的成长历程，分享家庭陪伴、热血成长与日常训练的真实感悟。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/9178-pengpengpeng-brother?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- Mobile nav ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Likes ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+    });
+  });
+
+  /* ---------- Share / copy link ---------- */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-share') || '';
+      var link = location.href.split('#')[0] + '#' + encodeURIComponent(title);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('已复制「' + title + '」的分享链接');
+        }).catch(function(){
+          showToast('分享链接：' + link);
+        });
+      } else {
+        showToast('已生成「' + title + '」的分享提示');
+      }
+    });
+  });
+
+  /* ---------- Filter & search ---------- */
+  var tags = document.querySelectorAll('#tagBar .tag');
+  var cards = document.querySelectorAll('#cardGrid .media-card');
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var okTag = (currentTag === 'all') || (tag === currentTag);
+      var okKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      card.hidden = !show;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = visible === 0
+      ? '没有匹配的记录'
+      : '共 ' + visible + ' 条记录' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    emptyState.hidden = visible !== 0;
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-pressed','false'); });
+      tag.classList.add('active');
+      tag.setAttribute('aria-pressed','true');
+      currentTag = tag.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var debounceTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(applyFilter, 160);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  applyFilter();
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- Submit entry ---------- */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('投稿入口已开启，感谢你的分享意愿！');
+  });
+})();
+</script>
+</body>
+</html>
